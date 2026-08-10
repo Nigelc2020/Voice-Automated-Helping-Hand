@@ -61,7 +61,7 @@ We reviewed **15 research papers** covering:
 - ✅ Develop robotic arm kinematics & simulations  
 - ✅ Integrate vision, voice, and arm control  
 - ✅ Build first working prototype  
-- 🔄 Fine-tuning and improvements  
+- ✅ Fine-tuning and improvements  
 
 ---
 
@@ -71,7 +71,7 @@ We reviewed **15 research papers** covering:
 - ✅ Testing YOLO for household object detection  
 - ✅ Integrating STT+YOLO into an app
 - ✅ Kinematics and simulations for the arm
-- 🔁 Fine-tuning dataset and overall system response time
+- ✅ Fine-tuning dataset and overall system response time
 
 ---
 
